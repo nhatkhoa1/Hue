@@ -1,0 +1,13 @@
+.dotnet/
+**/bin/
+**/obj/
+**/TestResults/
+**/node_modules/
+**/.pytest_cache/
+**/__pycache__/
+**/.venv/
+api/HueResolve.Api/uploads/
+client/dist/
+*.user
+*.suo
+*.log

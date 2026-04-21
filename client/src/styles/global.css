@@ -1,0 +1,203 @@
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap");
+
+:root {
+  color-scheme: light;
+  font-family: "Be Vietnam Pro", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(0, 140, 130, 0.15), transparent 30%),
+    linear-gradient(180deg, #f6fbfb 0%, #edf4f7 100%);
+  color: #17323b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+.app-layout {
+  min-height: 100vh;
+  background: transparent;
+}
+
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 0 28px;
+  background: rgba(247, 251, 251, 0.82);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(10, 108, 116, 0.12);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #0a6c74, #ef7d32);
+  color: white;
+  font-weight: 700;
+}
+
+.brand-title,
+.brand-subtitle {
+  margin: 0 !important;
+}
+
+.top-menu {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border-bottom: none;
+}
+
+.app-content {
+  padding: 28px;
+}
+
+.page-stack {
+  width: 100%;
+}
+
+.hero-section {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  gap: 24px;
+  padding: 32px;
+  border-radius: 32px;
+  background:
+    linear-gradient(130deg, rgba(8, 73, 79, 0.95), rgba(12, 111, 118, 0.92)),
+    linear-gradient(120deg, #0a6c74, #ef7d32);
+  color: white;
+  box-shadow: 0 22px 50px rgba(10, 108, 116, 0.18);
+}
+
+.hero-section .ant-typography,
+.hero-section .ant-statistic,
+.hero-section .ant-statistic-content,
+.hero-section .ant-statistic-title {
+  color: white !important;
+}
+
+.hero-copy {
+  max-width: 60ch;
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.hero-panel {
+  display: grid;
+  gap: 18px;
+  padding: 24px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.panel-card {
+  border: 1px solid rgba(10, 108, 116, 0.1);
+  box-shadow: 0 18px 40px rgba(18, 46, 64, 0.06);
+}
+
+.accent-card {
+  background:
+    linear-gradient(135deg, rgba(239, 125, 50, 0.18), rgba(255, 255, 255, 0.95));
+}
+
+.result-alert {
+  margin-bottom: 20px;
+}
+
+.map-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.map-wrap,
+.leaflet-map {
+  width: 100%;
+  height: 100%;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.map-summary {
+  padding: 8px 0;
+}
+
+.heat-pill {
+  min-width: 92px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(239, 125, 50, 0.14);
+  text-align: center;
+  font-weight: 600;
+}
+
+.centered-page {
+  display: grid;
+  place-items: center;
+  min-height: calc(100vh - 180px);
+}
+
+.login-card {
+  width: min(460px, 100%);
+}
+
+.status-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(10, 108, 116, 0.14);
+  font-weight: 600;
+}
+
+.status-chip.subtle {
+  background: rgba(23, 50, 59, 0.08);
+}
+
+.detail-line {
+  margin-top: 16px;
+}
+
+.w-full {
+  width: 100%;
+}
+
+@media (max-width: 960px) {
+  .app-header {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 16px;
+  }
+
+  .hero-section,
+  .map-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .app-content {
+    padding: 16px;
+  }
+}
